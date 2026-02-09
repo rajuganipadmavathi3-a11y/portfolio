@@ -5,179 +5,186 @@
     <title>Rajugani Padmavathi | Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
     <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
+        * {
             margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
             background-color: #f4f6f8;
             color: #333;
             line-height: 1.6;
         }
 
         header {
-            background-color: #0a192f;
-            color: #ffffff;
-            padding: 40px 20px;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 60px 20px;
             text-align: center;
         }
 
         header h1 {
-            margin: 0;
-            font-size: 32px;
+            font-size: 2.6rem;
+            font-weight: 700;
         }
 
         header p {
             margin-top: 10px;
-            font-size: 18px;
-            color: #cbd5e1;
+            font-size: 1.1rem;
+            opacity: 0.9;
         }
 
         section {
-            max-width: 900px;
+            max-width: 1000px;
             margin: 40px auto;
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            padding: 0 20px;
         }
 
-        section h2 {
-            border-bottom: 2px solid #0a192f;
-            padding-bottom: 8px;
+        h2 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+            border-left: 5px solid #1e3c72;
+            padding-left: 10px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
             margin-bottom: 20px;
-            color: #0a192f;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
         }
 
         ul {
-            padding-left: 20px;
+            list-style-type: none;
         }
 
-        li {
-            margin-bottom: 10px;
+        ul li {
+            padding: 8px 0;
         }
 
-        .project {
-            margin-bottom: 20px;
-        }
-
-        .project h3 {
-            margin-bottom: 5px;
-            color: #1e293b;
+        .skills span {
+            display: inline-block;
+            background: #e3ecff;
+            color: #1e3c72;
+            padding: 8px 14px;
+            margin: 6px;
+            border-radius: 20px;
+            font-size: 0.9rem;
         }
 
         footer {
+            background: #1e3c72;
+            color: white;
             text-align: center;
             padding: 20px;
-            background-color: #0a192f;
-            color: #ffffff;
             margin-top: 40px;
         }
 
         a {
-            color: #0a192f;
+            color: #1e3c72;
             text-decoration: none;
+            font-weight: 500;
         }
 
         a:hover {
             text-decoration: underline;
         }
+
+        .contact p {
+            margin: 8px 0;
+        }
     </style>
 </head>
+
 <body>
 
 <header>
     <h1>Rajugani Padmavathi</h1>
-    <p>B.Tech AI & Data Science | AI Intern | Aspiring Data & ML Engineer</p>
+    <p>B.Tech AI & Data Science | AI Intern | Aspiring Data & ML Professional</p>
 </header>
 
 <section>
     <h2>About Me</h2>
-    <p>
-        Hello 👋 <br><br>
-        I’m <strong>Rajugani Padmavathi</strong>, a <strong>B.Tech AI & Data Science final-year student</strong>
-        with hands-on experience in <strong>Artificial Intelligence, Machine Learning, and Data Analysis</strong>.
-        <br><br>
-        I worked as an <strong>AI Intern at Zetheta Algorithms</strong>, where I contributed to real-world AI projects
-        and gained practical exposure to industry-level problem solving.
-        <br><br>
-        I am passionate about building intelligent systems, analyzing data, and continuously improving my technical skills.
-        I am currently seeking <strong>internship and entry-level opportunities</strong> where I can learn, contribute,
-        and grow as a technology professional.
-    </p>
+    <div class="card">
+        <p>
+            I am a final-year B.Tech student specializing in Artificial Intelligence and Data Science.
+            I have hands-on experience in machine learning and data analysis through internship and
+            project-based learning. I enjoy solving real-world problems using data-driven approaches
+            and continuously improving my technical and analytical skills.
+        </p>
+    </div>
 </section>
 
 <section>
     <h2>Skills</h2>
-
-    <h3>Programming & Tools</h3>
-    <ul>
-        <li>Python</li>
-        <li>Git & GitHub</li>
-    </ul>
-
-    <h3>AI / Data</h3>
-    <ul>
-        <li>Machine Learning</li>
-        <li>Data Analysis</li>
-        <li>Anomaly Detection</li>
-    </ul>
-
-    <h3>Core Strengths</h3>
-    <ul>
-        <li>Problem Solving</li>
-        <li>Logical Thinking</li>
-        <li>Quick Learner</li>
-    </ul>
+    <div class="card skills">
+        <span>Python</span>
+        <span>Machine Learning</span>
+        <span>Data Analysis</span>
+        <span>Anomaly Detection</span>
+        <span>Problem Solving</span>
+        <span>Git & GitHub</span>
+    </div>
 </section>
 
 <section>
     <h2>Projects</h2>
 
-    <div class="project">
-        <h3>🔹 Anomaly Detection System</h3>
+    <div class="card">
+        <h3>Anomaly Detection System (Internship Project)</h3>
         <p>
-            Developed an AI-based anomaly detection system during my internship at Zetheta Algorithms.
-            The project focused on identifying unusual patterns in data.
-            <br>
-            <strong>Note:</strong> Project code is confidential and cannot be shared publicly as per company policy.
+            Developed an anomaly detection system as part of my AI internship. The project focused on
+            identifying unusual patterns in datasets using machine learning techniques.
+        </p>
+        <p><strong>Note:</strong> Project code is confidential and not shared publicly as per company policy.</p>
+    </div>
+
+    <div class="card">
+        <h3>Quantitative Risk Dashboard (Upcoming Project)</h3>
+        <p>
+            A planned dashboard project aimed at analyzing financial risk metrics such as volatility,
+            drawdown, correlations, and diversification. Currently in the design and development phase.
         </p>
     </div>
 
-    <div class="project">
-        <h3>🔹 Python Calculator</h3>
+    <div class="card">
+        <h3>Python Calculator (Personal Project)</h3>
         <p>
-            Built a calculator application using Python implementing basic arithmetic operations.
-            This project strengthened my understanding of functions, conditionals, and user input handling.
-        </p>
-    </div>
-
-    <div class="project">
-        <h3>🔹 MERN Stack / Python Developer Project</h3>
-        <p>
-            Worked on a developer-oriented project involving backend logic and application flow.
-            Gained experience in structuring applications and handling real-world requirements.
-        </p>
-    </div>
-
-    <div class="project">
-        <h3>🔹 Quantitative Risk Dashboard (In Progress)</h3>
-        <p>
-            Currently working on a quantitative finance dashboard project.
-            Focus areas include risk metrics, performance analysis, and data visualization.
+            Built a simple calculator using Python to strengthen understanding of functions,
+            control flow, and basic logic building.
         </p>
     </div>
 
 </section>
 
 <section>
+    <h2>Experience</h2>
+    <div class="card">
+        <h3>AI Intern – Zetheta Algorithms Private Limited</h3>
+        <p><em>Jan 2026 – Feb 2026</em></p>
+        <ul>
+            <li>Worked on machine learning-based anomaly detection systems.</li>
+            <li>Handled real-world datasets and model evaluation.</li>
+            <li>Improved practical understanding of AI workflows.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
     <h2>Contact</h2>
-    <ul>
-        <li>Email: <a href="mailto:rajuganipadmavathi3@gmail.com">rajuganipadmavathi3@gmail.com</a></li>
-        <li>LinkedIn: <a href="https://www.linkedin.com/in/rajugani-padmavathi-6b668b36b" target="_blank">
-            linkedin.com/in/rajugani-padmavathi</a></li>
-        <li>GitHub: <a href="https://github.com/rajuganipadmavathi3-a11y" target="_blank">
-            github.com/rajuganipadmavathi3-a11y</a></li>
-    </ul>
+    <div class="card contact">
+        <p>📧 Email: rajuganipadmavathi3@gmail.com</p>
+        <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/rajugani-padmavathi-6b668b36b" target="_blank">View Profile</a></p>
+        <p>💻 GitHub: <a href="https://github.com/rajuganipadmavathi3-a11y" target="_blank">View Repositories</a></p>
+    </div>
 </section>
 
 <footer>
